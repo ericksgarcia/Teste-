@@ -8,7 +8,7 @@
 - **Próximo teste:** mostrar a 10 pessoas; seguir se 4 voltarem no dia seguinte sem pedido.
 - **Falta:** conferir de novo a App Store e transformar em app de iPhone.
 
-## Pedra, papel, trajeto (em avaliação)
+## Pedra, papel, trajeto (guardada em 29/12/2026)
 - **Ideia:** traçar um caminho por todas as casas, andando só para a casa que você vence no jokenpô.
 - **Situação:** protótipo web jogável em `pedra-papel-trajeto/index.html`, com 100 fases de solução única, dica e fase do dia.
 - **Concorrência:** nada igual encontrado; o mais próximo é "Rock-Paper-Scissors", de Paul Scott, em que se movem mãos na horizontal para limpar a tela. Busca incompleta.
