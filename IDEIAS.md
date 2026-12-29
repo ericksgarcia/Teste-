@@ -28,3 +28,19 @@
 - Tijolos ao contrário: saturado na versão com laser, e fraco na simulação.
 
 A busca na App Store foi parcial: conferir as finalistas à mão num iPhone.
+
+# As 10 aprovadas (29/12/2026)
+Critério: regra em uma frase, um dedo, nenhum app idêntico encontrado e desafio medido em simulação. Falta testar com pessoas e conferir à mão na App Store.
+
+1. Pedra, papel, trajeto (protótipo pronto)
+2. Cobrinha ao contrário (protótipo pronto)
+3. Bombas na ordem: cada passo gasta 1 de todos os relógios; desarme todas a tempo. Só usar fases em que nem "a mais perto" nem "a mais urgente" resolvem. Acaso: 9,8% (5x5, 4 bombas) a 0,7% (7x7, 7 bombas).
+4. Cor ou número: caminho por todas as cartas, passando só para a vizinha de mesma cor ou número. Acaso: 25% (4x4) a 2% (6x6). Não usar nome nem visual de UNO.
+5. Damas em cadeia
+6. Cobra que encolhe: perde 1 pedaço por passo e ganha 2 por maçã; coma todas antes de sumir. Só usar fases em que ir sempre à maçã mais perto falha (48% delas em 7x7).
+7. Amarelinha: pulos de 1 e 2 casas, alternados, passando por todas. Acaso: 39% (10 casas) a 1% (28 casas). Solução única é rara: aceitar várias.
+8. Cara ou coroa: cada moeda pisada vira; deixe todas em cara com o mínimo de passos. Exige limite de passos.
+9. 2048 ao contrário
+10. Dominó em trilha
+
+Reprovadas nesta rodada: xadrez em que você vira a peça capturada (Echochess já existe na web) e conter o fogo com um muro por turno (firebreak e Scorchsaver já existem na web; escolha óbvia vence 62 a 80% das fases).
