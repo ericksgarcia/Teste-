@@ -16,3 +16,5 @@ Visual só por código, sem custo. Gemini somente para narração.
 
 ## Estilo do canal (pedido do usuário)
 Sem 3D, sem foto e sem imagem de IA. Xilogravura de cordel desenhada por código, papel colorido, letra de madeira, cortes rápidos no ritmo da fala. Todo vídeo termina com o folheto: a lista inteira para salvar. Motor reaproveitável em `02-salario-maternidade/`.
+
+Movimento sempre liso: nada de câmera sacudindo, contorno tremendo ou letra balançando depois de bater. As transições (rolo de tinta, corte seco) ficam.
