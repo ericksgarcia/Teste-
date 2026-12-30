@@ -14,3 +14,11 @@ Carro de som de cidade pequena anuncia, com solenidade, a morte de coisas e fase
 
 ## Outras propostas
 Cidade do Que Fechou; Edifício Precedente; Comissão de Acidentes Irrelevantes; Caramujo Cargas; Correio do Jumento; Dez Mil Vidas; Aluga-se em Fuxico; Briga de Divisa; Copa dos Sobrenomes; Que Bicho Dá Essa Folha?
+
+# Nova escolha: Flor de voz (30/12/2026)
+Um áudio vira uma flor animada: cada sílaba, uma pétala; força, duração e tom definem tamanho e cor. Substitui "Faleceu Hoje" como preferida, porque não depende de piada nem de revisão manual.
+- Pronto: motor (`flor-de-voz/flor.js`), página de teste (`flor-de-voz/index.html`) e vídeo piloto (`flor-de-voz/piloto.mp4`, voz sintética).
+- Prova de demanda: lojas da Etsy de quadro de onda sonora com 60,6 mil e 36,4 mil vendas acumuladas; quadro parecido no Brasil a R$ 95.
+- Parecido: Flover (projeto de hackathon) já fez flor a partir de áudio. Shimga vende arte de voz para imprimir a partir de US$ 3,99.
+- Hipótese de preço: grátis com assinatura; R$ 29 vídeo e arte em alta; cerca de R$ 149 quadro.
+- Teste: 14 vídeos com áudios reais autorizados. Seguir com 100 flores feitas por desconhecidos e 5 vendas.
