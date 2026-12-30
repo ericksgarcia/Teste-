@@ -44,3 +44,12 @@ Critério: regra em uma frase, um dedo, nenhum app idêntico encontrado e desafi
 10. Dominó em trilha
 
 Reprovadas nesta rodada: xadrez em que você vira a peça capturada (Echochess já existe na web) e conter o fogo com um muro por turno (firebreak e Scorchsaver já existem na web; escolha óbvia vence 62 a 80% das fases).
+
+# Crianças até 5 anos (30/12/2026)
+As 10 aprovadas não servem para essa idade: exigem planejar. Regras: sem texto, sem derrota, sem anúncio, sem coleta de dados, compra atrás de barreira para adultos, sessão curta com fim.
+
+1. **Missão bicho** (preferida): o celular fica virado para baixo e a voz pede ações ("pule como sapo"). Nenhum app igual encontrado.
+2. **Quatro mãos:** só funciona com adulto e criança tocando juntos. Mais próximo: Touch and Connect.
+3. **Cantiga que obedece:** cantigas brasileiras de domínio público que mudam com o toque da criança. Concorrência ainda não verificada.
+
+Descartadas por já existirem: fotos e voz da família (Peekaboo: Toddler Photos), caça às cores (KidCam), app de dormir (Tap to Sleep, Nighty Night), estátua (Freeze Beast), esconder o celular (Here Kitty!), hora de guardar brinquedos (Tocky, Lickety Split).
