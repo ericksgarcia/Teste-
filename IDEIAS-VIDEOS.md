@@ -30,3 +30,17 @@ Flor de voz fica arquivada. Vídeo curto mostra um direito pouco conhecido; a fe
 - Dica do trifásico: REN ANEEL 1000/2021, art. 105 (aumento de carga gratuito até 50 kW, sem acrescentar fase em rede de 2,3 kV ou mais) e art. 99 (sem carga mínima, o consumidor paga medição e adaptação). Padrão de entrada: em regra, do consumidor.
 - Pendente: ler o texto oficial das normas (sites bloqueados neste ambiente) antes de gravar.
 - Teste: 14 vídeos. Seguir com 300 conferências e 10 pedidos pagos.
+
+# Direitos pouco conhecidos: fila de temas (30/12/2026)
+O tema do trifásico foi descartado pelo usuário. Cada item precisa cumprir `dicas/REGRA-DE-OURO.md`. Base: buscas de 30/12/2026; conferir o texto oficial antes de gravar.
+1. Salário-maternidade para desempregada, autônoma e MEI (IN PRES/INSS 188/2025; pedido até 5 anos após o parto, a confirmar).
+2. Financiamento da casa quitado por invalidez ou morte (seguro MIP).
+3. Auxílio-acidente: 50% do salário de benefício, trabalhando. Não vale para MEI, autônomo e facultativo.
+4. Aparelho queimado por queda de energia (REN 1.000/2021; até 5 anos, segundo o Idec).
+5. Viagem para tratamento paga pelo SUS (TFD, Portaria SAS 55/1999).
+6. Escritura gratuita (Reurb-S, Lei 13.465/2017; depende da prefeitura).
+7. Cotas do PIS/Pasep de 1971 a 1988 para herdeiros (até setembro de 2028).
+8. Desconto na luz para quem usa aparelho médico em casa (renda até 3 salários mínimos).
+9. Água pela metade (Lei 14.898/2024; CadÚnico ou BPC).
+10. Conta de banco sem tarifa (Resolução 3.919/2010).
+Reservas: dentadura pelo SUS (fila), arquiteto gratuito (Lei 11.888/2008), troca de geladeira (só quando a distribuidora abre).
