@@ -1,0 +1,16 @@
+# Vídeos para Instagram que geram dinheiro (30/12/2026)
+5 agentes, 15 propostas. Preços e conversões são hipóteses; Instagram e TikTok não puderam ser verificados.
+
+## Escolhida: Faleceu Hoje
+Carro de som de cidade pequena anuncia, com solenidade, a morte de coisas e fases (nunca de pessoas ou bichos). Cada uma ganha túmulo permanente num cemitério que cresce.
+- Proposta, sem combinar, por 3 dos 5 agentes.
+- Dinheiro: vídeo personalizado a R$ 39 (despedida de solteiro, última parcela, troca de emprego). Cerca de 56 pedidos/mês para R$ 2.000.
+- Teste: 14 vídeos em 14 dias. Seguir com 5 vendas a desconhecidos; parar com 0 a 2; com 3 ou 4, trocar a oferta e repetir uma vez.
+- Vetos: morte real, bichos, ex identificável, marcas, acusações.
+
+## Reservas
+- Unidos de Você: escola de samba em miniatura desfila a vida de gente comum e recebe notas. R$ 79 a 149. Carnaval: 9/2/2027.
+- Vila Fulano: cidade fictícia com ruas em homenagem a gente comum. R$ 59.
+
+## Outras propostas
+Cidade do Que Fechou; Edifício Precedente; Comissão de Acidentes Irrelevantes; Caramujo Cargas; Correio do Jumento; Dez Mil Vidas; Aluga-se em Fuxico; Briga de Divisa; Copa dos Sobrenomes; Que Bicho Dá Essa Folha?
