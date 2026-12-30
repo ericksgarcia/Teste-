@@ -13,3 +13,6 @@ Antes de aprovar um roteiro, conferir:
 
 Sem termo técnico sem explicação. Sem prometer o que depende do caso.
 Visual só por código, sem custo. Gemini somente para narração.
+
+## Estilo do canal (pedido do usuário)
+Sem 3D, sem foto e sem imagem de IA. Xilogravura de cordel desenhada por código, papel colorido, letra de madeira, cortes rápidos no ritmo da fala. Todo vídeo termina com o folheto: a lista inteira para salvar. Motor reaproveitável em `02-salario-maternidade/`.

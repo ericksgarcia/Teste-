@@ -1,0 +1,24 @@
+{
+  "name": "col",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@fontsource/alfa-slab-one": "^6.0.1",
+    "@fontsource/bevan": "^6.0.1",
+    "@fontsource/bowlby-one": "^6.0.0",
+    "@fontsource/rye": "^6.0.0",
+    "@fontsource/ultra": "^6.0.0",
+    "@fontsource/zilla-slab": "^6.0.0",
+    "gsap": "^3.15.1",
+    "perfect-freehand": "^1.2.3",
+    "rough-notation": "^0.5.1",
+    "roughjs": "^4.6.6"
+  }
+}
