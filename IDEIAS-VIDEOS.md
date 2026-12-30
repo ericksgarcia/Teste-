@@ -22,3 +22,11 @@ Um áudio vira uma flor animada: cada sílaba, uma pétala; força, duração e 
 - Parecido: Flover (projeto de hackathon) já fez flor a partir de áudio. Shimga vende arte de voz para imprimir a partir de US$ 3,99.
 - Hipótese de preço: grátis com assinatura; R$ 29 vídeo e arte em alta; cerca de R$ 149 quadro.
 - Teste: 14 vídeos com áudios reais autorizados. Seguir com 100 flores feitas por desconhecidos e 5 vendas.
+
+# Direção atual: dicas que ninguém conta + ferramenta (ideia do usuário, 30/12/2026)
+Flor de voz fica arquivada. Vídeo curto mostra um direito pouco conhecido; a ferramenta confere se a pessoa tem direito e gera o pedido pronto.
+- Começar com página web, não app de loja. Conferência grátis; pedido pronto pago (R$ 9,90, hipótese).
+- Regra: toda dica com norma, condição e "quando não vale". Nunca orientar a declarar algo falso.
+- Dica do trifásico: REN ANEEL 1000/2021, art. 105 (aumento de carga gratuito até 50 kW, sem acrescentar fase em rede de 2,3 kV ou mais) e art. 99 (sem carga mínima, o consumidor paga medição e adaptação). Padrão de entrada: em regra, do consumidor.
+- Pendente: ler o texto oficial das normas (sites bloqueados neste ambiente) antes de gravar.
+- Teste: 14 vídeos. Seguir com 300 conferências e 10 pedidos pagos.
